@@ -34,7 +34,7 @@
             <div class="left flexible__content background-color-transparent">
                 <div class="h3">Who We Are</div>
                 <div class="bodytext large-body">
-                    <p>{{ config('app.name') }} is specialises in the cultivation, extraction, processing and commercialisation of indigenous medicinal and aromatic plants.</p>
+                    <p>{{ config('app.name') }} specialises in the cultivation, extraction, processing and commercialisation of indigenous medicinal and aromatic plants.</p>
                     <p>We operate across the agricultural and industrial value chain, transforming plant-based resources into high-value natural ingredients and finished products for the fragrance, essential oils, cosmetics, personal care, wellness and other industries.</p>
                 </div>
             </div>
