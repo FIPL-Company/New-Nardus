@@ -29,7 +29,7 @@
                 <div class="banner__overlay variant-dark"></div>
                 <div class="banner__content banner__content_index text-light" style="margin-left: 0;">
                     <div class="content-wrapper" style="display: flex; align-items: center; flex-direction: column; text-align: center;">
-                        <div class="banner__heading h1">Promoting Nigerian indigenous plants <br> and herbs for economic diversification</div>
+                        <div class="banner__heading h1">Unlocking Nature. Advancing Science. Creating Value.</div>
                         <a href="{{route('aboutUs')}}" class="style-light variant-secondary h5 arrow-link">
                             Learn more
                             <span class="arrow-circle"><i class="fa fa-long-arrow-right" aria-hidden="true"></i></span>
@@ -46,7 +46,7 @@
                 <div class="banner__overlay variant-dark"></div>
                 <div class="banner__content banner__content_index text-light" style="margin-left: 0;">
                     <div class="content-wrapper" style="display: flex; align-items: center; flex-direction: column; text-align: center;">
-                        <div class="banner__heading h1">Promoting Nigerian indigenous plants <br> and herbs for economic diversification</div>
+                        <div class="banner__heading h1">Unlocking Nature. Advancing Science. Creating Value.</div>
                         <a href="{{route('aboutUs')}}" class="style-light variant-secondary h5 arrow-link">
                             Learn more
                             <span class="arrow-circle"><i class="fa fa-long-arrow-right" aria-hidden="true"></i></span>
@@ -120,12 +120,12 @@
                         <img src="{{URL::asset('assets/images/Nardus-signs.png')}}" alt="Nardus Signs">
                     </div>
                     <div class="news-content">
-                        <h3 class="news-title">Nardus Signs $100M Essential Oil Offtake MoU with Best Engineering Technology</h3>
+                        <h3 class="news-title">{{config('app.name')}} Signs $100M Essential Oil Offtake MoU with Best Engineering Technology</h3>
                         <p class="news-description">
-                            Nardus Limited has partnered with Best Engineering Technology of Hyderabad, India, to offtake 500+ tons of essential oils from Nigeria. Beyond purchasing, Best Engineering Technology will provide technical expertise and training.
+                            {{config('app.name')}} has partnered with Best Engineering Technology of Hyderabad, India, to offtake 500+ tons of essential oils from Nigeria. Beyond purchasing, Best Engineering Technology will provide technical expertise and training.
                         </p>
                         <p class="news-description">
-                            The project covers 3,000 hectares across Ogun, Oyo, and Kogi states, engaging 1,250 youths and women. Key crops include lemongrass, basil, thyme, ginger, and turmeric, with operations underway at Nardus&rsquo; processing hubs in Abeokuta, Tede, and Lokoja.
+                            The project covers 3,000 hectares across Ogun, Oyo, and Kogi states, engaging 1,250 youths and women. Key crops include lemongrass, basil, thyme, ginger, and turmeric, with operations underway at {{config('app.name')}}&rsquo; processing hubs in Abeokuta, Tede, and Lokoja.
                         </p>
                         <p class="news-description">
                             This agreement strengthens Nigeria&rsquo;s non-oil exports while creating sustainable economic opportunities.
