@@ -5,7 +5,7 @@
         <div id="banner__slider" style="width: 100%;">
             <div class="banner">
                 <div class="banner__images">
-                    <div class="banner__image lazyloaded" data-lazyload-576-src="{{URL::asset('assets/images/essentialOilBanner.jpeg')}}" data-lazyload-768-src="{{URL::asset('assets/images/essentialOilBanner.jpeg')}}" data-lazyload-992-src="{{URL::asset('assets/images/essentialOilBanner.jpeg')}}" data-lazyload-1200-src="{{URL::asset('assets/images/essentialOilBanner.jpeg')}}" data-lazyload-1400-src="{{URL::asset('assets/images/essentialOilBanner.jpeg')}}" data-lazyload-1920-src="{{URL::asset('assets/images/essentialOilBanner.jpeg')}}" data-lazyload-2560-src="{{URL::asset('assets/images/essentialOilBanner.jpeg')}}" style="background-image: url(&quot;{{URL::asset('assets/images/essentialOilBanner.jpeg')}}&quot;);"></div>
+                    <div class="banner__image lazyloaded" data-lazyload-576-src="{{URL::asset('assets/images/essentialOilBanner.jpeg')}}" data-lazyload-768-src="{{URL::asset('assets/images/essentialOilBanner.jpeg')}}" data-lazyload-992-src="{{URL::asset('assets/images/essentialOilBanner.jpeg')}}" data-lazyload-1200-src="{{URL::asset('assets/images/essentialOilBanner.jpeg')}}" data-lazyload-1400-src="{{URL::asset('assets/images/essentialOilBanner.jpeg')}}" data-lazyload-1920-src="{{URL::asset('assets/images/essentialOilBanner.jpeg')}}" data-lazyload-2560-src="{{URL::asset('assets/images/essentialOilBanner.jpeg')}}" style="background-image: url(&quot;{{URL::asset('assets/images/essentialOilBanner.jpeg')}}&quot;);" role="img" aria-label="Essential oils banner"></div>
                 </div>
                 <div class="banner__overlay variant-dark"></div>
                 <div class="banner__content text-light">
@@ -16,7 +16,7 @@
             </div>
         </div>
     </div>
-    <div class="scroll-down" id="scrollArrow">
+    <div class="scroll-down" id="scrollArrow" aria-hidden="true">
         &#x2193; <!-- Down Arrow -->
     </div>
 </section>
@@ -29,7 +29,7 @@
             <div class="grid">
                 <div class="flip-card">
                     <div class="flip-card-inner">
-                        <div class="flip-card-front" style="background-image: url('{{URL::asset('assets/images/essentialOil/lemongrass-oil.png')}}');">
+                        <div class="flip-card-front" style="background-image: url('{{URL::asset('assets/images/essentialOil/lemongrass-oil.png')}}');" role="img" aria-label="Lemongrass oil">
                             <span>Lemongrass Oil</span>
                         </div>
                         <div class="flip-card-back">
@@ -41,8 +41,8 @@
 
                 <div class="flip-card">
                     <div class="flip-card-inner">
-                        <div class="flip-card-front" style="background-image: url('{{URL::asset('assets/images/essentialOil/thyme-oil.png')}}');">
-                           <span>Thyme Oil</span>
+                        <div class="flip-card-front" style="background-image: url('{{URL::asset('assets/images/essentialOil/thyme-oil.png')}}');" role="img" aria-label="Thyme oil">
+                            <span>Thyme Oil</span>
                         </div>
                         <div class="flip-card-back">
                             <h3>Thyme Essential Oil</h3>
@@ -53,19 +53,19 @@
 
                 <div class="flip-card">
                     <div class="flip-card-inner">
-                        <div class="flip-card-front" style="background-image: url('{{URL::asset('assets/images/essentialOil/turmeric-oil.png')}}');">
+                        <div class="flip-card-front" style="background-image: url('{{URL::asset('assets/images/essentialOil/turmeric-oil.png')}}');" role="img" aria-label="Turmeric oil">
                             <span>Turmeric Oil</span>
                         </div>
                         <div class="flip-card-back">
                             <h3>Turmeric Essential Oil</h3>
-                            It is extracted from the rhizomes of turmeric, this oil is rich in curcumin, known for its anti-inflammatory, antimicrobial, and antioxidant properties. It is widely used in skincare, pain relief, wound healing, and immune support. It is also a popular ingredient in massage oils and aromatherapy for reducing stress and promoting relaxation.
+                            Extracted from the rhizomes of turmeric, this oil is rich in curcumin, known for its anti-inflammatory, antimicrobial, and antioxidant properties. It is widely used in skincare, pain relief, wound healing, and immune support. It is also a popular ingredient in massage oils and aromatherapy for reducing stress and promoting relaxation.
                         </div>
                     </div>
                 </div>
 
                 <div class="flip-card">
                     <div class="flip-card-inner">
-                        <div class="flip-card-front" style="background-image: url('{{URL::asset('assets/images/essentialOil/bitterleaf-oil.png')}}');">
+                        <div class="flip-card-front" style="background-image: url('{{URL::asset('assets/images/essentialOil/bitterleaf-oil.png')}}');" role="img" aria-label="Bitter leaf oil">
                             <span>Bitter Leaf Oil</span>
                         </div>
                         <div class="flip-card-back">
@@ -77,31 +77,31 @@
 
                 <div class="flip-card">
                     <div class="flip-card-inner">
-                        <div class="flip-card-front" style="background-image: url('{{URL::asset('assets/images/essentialOil/coffee-oil.jpeg')}}');">
+                        <div class="flip-card-front" style="background-image: url('{{URL::asset('assets/images/essentialOil/coffee-oil.jpeg')}}');" role="img" aria-label="Coffee oil">
                             <span>Coffee Oil</span>
                         </div>
                         <div class="flip-card-back">
                             <h3>Coffee Essential Oil</h3>
-                            it is  rich in antioxidants, caffeine, and essential fatty acids, making it highly beneficial for anti-aging, skin rejuvenation, and hair growth. It helps reduce puffiness, boost collagen production, and improve circulation. Additionally, coffee oil is used in aromatherapy for its invigorating scent, which enhances focus and mental clarity.
+                            Coffee oil is rich in antioxidants, caffeine, and essential fatty acids, making it highly beneficial for anti-aging, skin rejuvenation, and hair growth. It helps reduce puffiness, boost collagen production, and improve circulation. Additionally, coffee oil is used in aromatherapy for its invigorating scent, which enhances focus and mental clarity.
                         </div>
                     </div>
                 </div>
 
                 <div class="flip-card">
                     <div class="flip-card-inner">
-                        <div class="flip-card-front" style="background-image: url('{{URL::asset('assets/images/essentialOil/water-hyacinth-oil.png')}}');">
+                        <div class="flip-card-front" style="background-image: url('{{URL::asset('assets/images/essentialOil/water-hyacinth-oil.png')}}');" role="img" aria-label="Water hyacinth oil">
                             <span>Water Hyacinth Oil</span>
                         </div>
                         <div class="flip-card-back">
                             <h3>Water Hyacinth Essential Oil</h3>
-                            It is valued for its moisturizing, antimicrobial, anti-inflammatory, and skin-soothing properties. It is commonly used in skincare, haircare, and eco-friendly product formulations due to its hydrating and protective benefits. Additionally, water hyacinth oil is gaining attention in sustainable product innovation, as it utilizes an otherwise invasive aquatic plant to create value-added products.
+                            Water hyacinth oil is valued for its moisturizing, antimicrobial, anti-inflammatory, and skin-soothing properties. It is commonly used in skincare, haircare, and eco-friendly product formulations due to its hydrating and protective benefits. Additionally, it is gaining attention in sustainable product innovation, as it utilizes an otherwise invasive aquatic plant to create value-added products.
                         </div>
                     </div>
                 </div>
 
                 <div class="flip-card">
                     <div class="flip-card-inner">
-                        <div class="flip-card-front" style="background-image: url('{{URL::asset('assets/images/essentialOil/ginger-oil.png')}}');">
+                        <div class="flip-card-front" style="background-image: url('{{URL::asset('assets/images/essentialOil/ginger-oil.png')}}');" role="img" aria-label="Ginger oil">
                             <span>Ginger Oil</span>
                         </div>
                         <div class="flip-card-back">
@@ -113,19 +113,19 @@
 
                 <div class="flip-card">
                     <div class="flip-card-inner">
-                        <div class="flip-card-front" style="background-image: url('{{URL::asset('assets/images/essentialOil/tobacco-oil.png')}}');">
+                        <div class="flip-card-front" style="background-image: url('{{URL::asset('assets/images/essentialOil/tobacco-oil.png')}}');" role="img" aria-label="Tobacco oil">
                             <span>Tobacco Oil</span>
                         </div>
                         <div class="flip-card-back">
                             <h3>Tobacco Essential Oil</h3>
-                            Tobacco oil carries a deep, earthy aroma with sweet, woody undertones—perfect for fragrances and aromatherapy. Nicotine-free, it is carefully extracted for purity and richness, adding depth and warmth to custom blends.
+                            Tobacco oil carries a deep, earthy aroma with sweet, woody undertones&mdash;perfect for fragrances and aromatherapy. Nicotine-free, it is carefully extracted for purity and richness, adding depth and warmth to custom blends.
                         </div>
                     </div>
                 </div>
 
                 <div class="flip-card">
                     <div class="flip-card-inner">
-                        <div class="flip-card-front" style="background-image: url('{{URL::asset('assets/images/essentialOil/siam-weed-oil.png')}}');">
+                        <div class="flip-card-front" style="background-image: url('{{URL::asset('assets/images/essentialOil/siam-weed-oil.png')}}');" role="img" aria-label="Siam weed oil">
                             <span>Siam Weed Oil</span>
                         </div>
                         <div class="flip-card-back">
@@ -137,12 +137,24 @@
 
                 <div class="flip-card">
                     <div class="flip-card-inner">
-                        <div class="flip-card-front" style="background-image: url('{{URL::asset('assets/images/essentialOil/sweet-basil-oil.png')}}');">
+                        <div class="flip-card-front" style="background-image: url('{{URL::asset('assets/images/essentialOil/sweet-basil-oil.png')}}');" role="img" aria-label="Sweet basil oil">
                             <span>Sweet Basil Oil</span>
                         </div>
                         <div class="flip-card-back">
                             <h3>Sweet Basil Essential Oil</h3>
-                            Sweet basil  essential oil is widely used for its fresh, herbaceous aroma and therapeutic benefits. It is known for its calming and uplifting properties, helping to relieve stress and mental fatigue. The oil also has antibacterial and anti-inflammatory effects, making it beneficial for skincare, respiratory health, and pain relief. Additionally, sweet basil oil is commonly used in aromatherapy, natural medicine, and perfumery.
+                            Sweet basil essential oil is widely used for its fresh, herbaceous aroma and therapeutic benefits. It is known for its calming and uplifting properties, helping to relieve stress and mental fatigue. The oil also has antibacterial and anti-inflammatory effects, making it beneficial for skincare, respiratory health, and pain relief. Additionally, sweet basil oil is commonly used in aromatherapy, natural medicine, and perfumery.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flip-card">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front" style="background-image: url('{{URL::asset('assets/images/essentialOil/palmarosa-oil.png')}}');" role="img" aria-label="Palmarosa oil">
+                            <span>Palmarosa Oil</span>
+                        </div>
+                        <div class="flip-card-back">
+                            <h3>Palmarosa Essential Oil</h3>
+                            Palmarosa Essential Oil is a botanical extract valued for its fresh, floral fragrance and wide range of industrial applications. It serves as a natural ingredient in cosmetics, skincare, personal care, perfumery and wellness formulations, offering opportunities for innovation across the phytochemical and natural products industry.
                         </div>
                     </div>
                 </div>
@@ -150,9 +162,8 @@
         </div>
     </section>
 </main>
-<main id="content" class="content-wrapper">
+<section id="shop-cta" class="content-wrapper">
     <div id="c973" class="frame frame-default ctype-iffcomponents_flexible tx-iff-components-flexible layout-3 image-width-medium images-0">
-        <!-- <div class="content-section-title">Click and shop now</div> -->
         <div class="left">
             <div class="flexible__mobile-bodytext">
             </div><a href="https://shop.nardus.ng/shop/" target="_blank" class="cta-button style-color variant-primary" rel="noopener noreferrer">SHOP NOW</a>
@@ -163,16 +174,16 @@
             </div>
         </div>
     </div>
-</main>
+</section>
 
 @endsection
 
 <!-- Footer -->
 @section('footer')
 @includeIf('layouts.footer', [
-'whatsapp' => 'https://wa.me/+2348147870307',
+'whatsapp' => 'https://wa.me/2348147870307',
 'facebook' => 'https://www.facebook.com/narduslemongrassessential',
-'instagram' => 'https://www.instagram.com/narduscosmetics?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==',
+'instagram' => 'https://www.instagram.com/narduscosmetics',
 'twitter' => '#',
 ])
 @endsection
