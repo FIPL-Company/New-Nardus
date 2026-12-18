@@ -139,7 +139,7 @@
 
 <div class="display-banner">
     <div class="display-banner-overlay">
-        <h1 class="display-banner-title">About {{config('app.name')}}</h1>
+        <h1 class="display-banner-title">About Nardus</h1>
         <p class="display-banner-subtitle">{{config('app.name')}} is an integrated value chain enterprise transforming aromatic and medicinal plants into high-value natural products.</p>
         <a href="{{route('aboutUs')}}" class="display-cta-button">Learn More</a>
     </div>
