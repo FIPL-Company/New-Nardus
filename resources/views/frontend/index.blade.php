@@ -91,18 +91,18 @@
             </div>
             <div class="text-card">
                 <h2>Our Sustainability</h2>
-                <p>At {{config('app.name')}}, sustainability is at the heart of everything we do. Partnering with over 700 farmers, we cultivate aromatic plants like Lemongrass, Basil, Thyme, Turmeric, and Ginger using eco-friendly practices.</p>
-                <p>Our sustainable processing ensures premium essential oils for flavors, fragrances, and cosmetics while supporting natural scent and cosmetic production.</p>
-                <p>By prioritizing ethically sourced herbs, innovation, and strategic partnerships, we uphold industry standards and drive a greener future.</p>
+                <p>
+                    {{config('app.name')}}, upholds sustainability at the heart of everything we do. We partner with farmers to cultivate medicinal and aromatic plants like palmarosa, lemongrass, scent leaf, thyme, turmeric, and ginger using eco-friendly practices.
+                </p>
             </div>
         </div>
-        <div id="c4" class="featured-news frame frame-default ctype-iffcomponents_flexible layout-1 image-width-medium images-1">
+        <!-- <div id="c4" class="featured-news frame frame-default ctype-iffcomponents_flexible layout-1 image-width-medium images-1">
             <div class="title-container">
                 <h2 class="section-title">Featured News</h2>
             </div>
-            <div class="news-grid">
+            <div class="news-grid"> -->
                 <!-- News Card 1 -->
-                <div class="news-card">
+                <!-- <div class="news-card">
                     <div class="news-image">
                         <img src="{{URL::asset('assets/images/N-65.png')}}" alt="N-65">
                     </div>
@@ -112,10 +112,10 @@
                             The potency of Nigerian aromatic plants is unlocked in the N-65 fragrance, a combination of natural oil extracts from indigenous Nigerian plants. It celebrates the 65th independence anniversary of Nigeria. &ldquo;Even in the diversity of the aroma in the different plants, they blend together to give a sweet scent of unity.&rdquo;
                         </p>
                     </div>
-                </div>
+                </div> -->
 
                 <!-- News Card 2 -->
-                <div class="news-card">
+                <!-- <div class="news-card">
                     <div class="news-image">
                         <img src="{{URL::asset('assets/images/Nardus-signs.png')}}" alt="Nardus Signs">
                     </div>
@@ -133,7 +133,7 @@
                     </div>
                 </div>
             </div>
-        </div>
+        </div> -->
     </section>
 </main>
 

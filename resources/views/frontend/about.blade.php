@@ -76,18 +76,24 @@
                 Connecting Nigerian botanical resources to local and international markets through strategic partnerships, supply agreements and exports.
             </div>
         </div>
-        <!-- <div id="c57" class="frame frame-default ctype-iffcomponents_panel tx-iff-components-panel size-standard type-signpost">
-            <div class="panel lazyload" data-lazyload-576-src="{{URL::asset('assets/images/vision.png')}}" data-lazyload-768-src="{{URL::asset('assets/images/vision.png')}}" data-lazyload-1024-src="{{URL::asset('assets/images/vision.png')}}" data-lazyload-1440-src="{{URL::asset('assets/images/vision.png')}}" data-lazyload-2560-src="{{URL::asset('assets/images/vision.png')}}">
+        <div id="c57" class="frame frame-default ctype-iffcomponents_panel tx-iff-components-panel size-standard type-signpost">
+            <div class="panel lazyload" data-lazyload-576-src="{{URL::asset('assets/images/Nardus-signs.png')}}" data-lazyload-768-src="{{URL::asset('assets/images/Nardus-signs.png')}}" data-lazyload-1024-src="{{URL::asset('assets/images/Nardus-signs.png')}}" data-lazyload-1440-src="{{URL::asset('assets/images/Nardus-signs.png')}}" data-lazyload-2560-src="{{URL::asset('assets/images/Nardus-signs.png')}}">
                 <div class="content-wrapper">
                     <div class="panel__content background-color-blue text-light">
                         <div class="h3">Our Vision</div>
                         <div class="bodytext large-body">
-                            <p>To be the leading global provider of natural wellness and household products.</p>
+                            <p>{{config('app.name')}} is positioning the plant extract industry to generate an annual $1 billion revenue from the Nigeria Non-Oil sector.</p>
+
+                            <p>The global herbal market is worth roughly $120–$160 billion a year, {{config('app.name')}} is leading industrial-scale extraction, standardization, and export compliance for plant extracts in Nigeria</p>
+
+                            <p>Moving beyond raw roots, leaves, and bark to standardized extracts, essential oils, nutraceutical ingredients, and pharmaceutical intermediates will capture much higher export margins.</p>
+
+                            <p>We are working with farmers to create cluster  farms for high-demand medicinal and aromatic plants to keep supply steady for production.</p>
                         </div>
                     </div>
                 </div>
             </div>
-        </div> -->
+        </div>
         <!-- <div id="c58" class="frame frame-default ctype-iffcomponents_flexible tx-iff-components-flexible layout-1 image-width-medium images-1">
             <div class="left flexible__image-container">
                 <div class="flexible__image lazyload" style="min-height: 350px !important;" data-lazyload-400-src="{{URL::asset('assets/images/mission.png')}}" data-lazyload-600-src="{{URL::asset('assets/images/mission.png')}}" data-lazyload-800-src="{{URL::asset('assets/images/mission.png')}}" role="img" aria-label="Our mission">
