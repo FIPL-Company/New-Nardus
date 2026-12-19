@@ -100,7 +100,7 @@
             <div class="panel lazyload" data-lazyload-576-src="{{URL::asset('assets/images/Nardus-signs.png')}}" data-lazyload-768-src="{{URL::asset('assets/images/Nardus-signs.png')}}" data-lazyload-1024-src="{{URL::asset('assets/images/Nardus-signs.png')}}" data-lazyload-1440-src="{{URL::asset('assets/images/Nardus-signs.png')}}" data-lazyload-2560-src="{{URL::asset('assets/images/Nardus-signs.png')}}">
                 <div class="content-wrapper">
                     <div class="panel__content background-color-blue text-light">
-                        <div class="h3">Our Vision</div>
+                        <div class="h3">NARDUS VISION 2030</div>
                         <div class="bodytext large-body">
                             <p>{{config('app.name')}} is positioning the plant extract industry to generate an annual $1 billion revenue from the Nigeria Non-Oil sector.</p>
 
